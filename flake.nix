@@ -28,7 +28,7 @@
       ...
     }: let
       cfg = config.programs.logi-hypr;
-      defaultPackage = self.packages.${pkgs.system}.default;
+      defaultPackage = self.packages.${pkgs.stdenv.hostPlatform.system}.default;
     in {
       options.programs.logi-hypr = {
         enable = lib.mkEnableOption "logitech gesture support for hyprland";
@@ -137,7 +137,7 @@
       ...
     }: let
       cfg = config.programs.logi-hypr;
-      defaultPackage = self.packages.${pkgs.system}.default;
+      defaultPackage = self.packages.${pkgs.stdenv.hostPlatform.system}.default;
     in {
       options.programs.logi-hypr = {
         enable = lib.mkEnableOption "logitech gesture support for hyprland";
